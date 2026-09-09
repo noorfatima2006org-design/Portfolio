@@ -6,6 +6,7 @@
   --accent-primary: #6366f1;
   --accent-hover: #4f46e5;
   --border-color: #334155;
+  --track-color: #334155;
   --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   --transition: all 0.3s ease;
 }
@@ -18,6 +19,7 @@
   --accent-primary: #4f46e5;
   --accent-hover: #4338ca;
   --border-color: #e2e8f0;
+  --track-color: #e2e8f0;
 }
 
 * {
@@ -81,7 +83,7 @@ body {
   color: var(--accent-primary);
 }
 
-.theme-switch {
+.themeswitch {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -90,7 +92,7 @@ body {
   cursor: pointer;
 }
 
-.theme-switch input {
+.themeswitch input {
   opacity: 0;
   width: 0;
   height: 0;
@@ -109,14 +111,14 @@ body {
   padding: 0 6px;
 }
 
-.slider-icon {
+.slidericon {
   font-size: 0.7rem;
   line-height: 1;
   pointer-events: none;
   opacity: 0.85;
 }
 
-.slider-thumb {
+.sliderthumb {
   position: absolute;
   top: 3px;
   left: 3px;
@@ -128,15 +130,15 @@ body {
   transition: var(--transition);
 }
 
-.theme-switch input:checked ~ .slider {
+.themeswitch input:checked ~ .slider {
   background-color: var(--accent-primary);
 }
 
-.theme-switch input:checked ~ .slider .slider-thumb {
+.themeswitch input:checked ~ .slider .sliderthumb {
   transform: translateX(24px);
 }
 
-.theme-switch input:focus-visible ~ .slider {
+.themeswitch input:focus-visible ~ .slider {
   outline: 2px solid var(--accent-primary);
   outline-offset: 2px;
 }
@@ -226,6 +228,68 @@ body {
 
 .links a:hover {
   color: var(--accent-primary);
+}
+
+/* Skills Section Styling */
+.skills-section {
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: var(--track-color);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background-color: var(--accent-primary);
+  border-radius: 5px;
+  transition: width 1s ease-in-out;
+}
+
+/* In-Process Skills Styles */
+.status-badge {
+  font-size: 0.85rem;
+  color: #ff9800;
+  background: rgba(255, 152, 0, 0.15);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.progress.animated-progress {
+  background: linear-gradient(90deg, #ff9800, #f44336);
 }
 
 @media (max-width: 768px) {

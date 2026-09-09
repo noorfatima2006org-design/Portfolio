@@ -1,34 +1,33 @@
-// script.js
+//Theme toggle logic
+const themeToggle = document.getElementById('themetogglecheckbox');
+const root = document.documentElement;
 
-// Select DOM elements
-const themeCheckbox = document.getElementById('theme-toggle-checkbox');
+function setTheme(light) {
+  root.setAttribute('data-theme', light ? 'light' : 'dark');
+  if (themeToggle) themeToggle.checked = light;
+}
 
-// Function to apply theme settings
-function applyTheme(theme) {
-  if (theme === 'light') {
-    document.documentElement.setAttribute('data-theme', 'light');
-    themeCheckbox.checked = true;
+if (themeToggle) {
+  const saved = localStorage.getItem('theme');
+
+  if (saved) {
+    setTheme(saved === 'light');
   } else {
-    document.documentElement.removeAttribute('data-theme');
-    themeCheckbox.checked = false;
+    const systemLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+    setTheme(systemLight);
+  }
+
+  themeToggle.addEventListener('change', function () {
+    setTheme(this.checked);
+    localStorage.setItem('theme', this.checked ? 'light' : 'dark');
+  });
+}
+
+//Skill processing bar logic
+const bars = document.querySelectorAll('.progress');
+for (let i = 0; i < bars.length; i++) {
+  const width = bars[i].getAttribute('data-width');
+  if (width) {
+    bars[i].style.width = width + '%';
   }
 }
-
-// Retrieve saved theme preference; if none saved yet, follow the
-// visitor's system/browser setting instead of always forcing dark
-const savedTheme = localStorage.getItem('theme');
-
-if (savedTheme) {
-  applyTheme(savedTheme);
-} else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
-  applyTheme('light');
-} else {
-  applyTheme('dark');
-}
-
-// Toggle theme when the switch is flipped
-themeCheckbox.addEventListener('change', () => {
-  const newTheme = themeCheckbox.checked ? 'light' : 'dark';
-  localStorage.setItem('theme', newTheme);
-  applyTheme(newTheme);
-});
