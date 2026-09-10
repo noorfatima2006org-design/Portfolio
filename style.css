@@ -292,6 +292,116 @@ body {
   background: linear-gradient(90deg, #ff9800, #f44336);
 }
 
+/* Projects Section Styling */
+.projects-section {
+  padding: 50px 20px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: -18px;
+  margin-bottom: 36px;
+  font-size: 1rem;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 24px;
+  transition: var(--transition);
+}
+
+.project-card:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-4px);
+}
+
+.project-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.project-tech li {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background: color-mix(in srgb, var(--accent-primary) 12%, transparent);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.project-link:hover {
+  color: var(--accent-primary);
+}
+
+.gh-icon {
+  flex-shrink: 0;
+}
+
+.project-link-live {
+  margin-left: auto;
+  color: var(--accent-primary);
+}
+
+.project-link-live:hover {
+  color: var(--accent-hover);
+}
+
+.link-arrow {
+  transition: transform 0.2s ease;
+}
+
+.project-link-live:hover .link-arrow {
+  transform: translate(2px, -2px);
+}
+
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
