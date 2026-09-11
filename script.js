@@ -23,11 +23,19 @@ if (themeToggle) {
   });
 }
 
-//Skill processing bar logic
+//Skill processing bar logic - animate on scroll into view
 const bars = document.querySelectorAll('.progress');
-for (let i = 0; i < bars.length; i++) {
-  const width = bars[i].getAttribute('data-width');
-  if (width) {
-    bars[i].style.width = width + '%';
-  }
-}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const width = entry.target.getAttribute('data-width');
+      if (width) {
+        entry.target.style.width = width + '%';
+      }
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+
+bars.forEach(bar => observer.observe(bar));
