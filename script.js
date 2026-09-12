@@ -1,4 +1,4 @@
-//Theme toggle logic
+// Theme toggle logic
 const themeToggle = document.getElementById('themetogglecheckbox');
 const root = document.documentElement;
 
@@ -23,7 +23,7 @@ if (themeToggle) {
   });
 }
 
-//Skill processing bar logic - animate on scroll into view
+// Skill progress bar logic - animate on scroll into view
 const bars = document.querySelectorAll('.progress');
 
 const observer = new IntersectionObserver((entries) => {
@@ -39,3 +39,42 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.3 });
 
 bars.forEach(bar => observer.observe(bar));
+
+// Footer - auto-update copyright year
+const footerYear = document.getElementById('footerYear');
+if (footerYear) {
+  footerYear.textContent = new Date().getFullYear();
+}
+
+// Contact form - opens the user's email client with the message pre-filled
+const contactForm = document.getElementById('contactForm');
+const formNote = document.getElementById('formNote');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('cf-name').value.trim();
+    const email = document.getElementById('cf-email').value.trim();
+    const message = document.getElementById('cf-message').value.trim();
+
+    if (!name || !email || !message) {
+      if (formNote) {
+        formNote.textContent = 'Please fill in all fields before sending.';
+        formNote.classList.remove('success');
+      }
+      return;
+    }
+
+    const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    const mailtoLink = `mailto:noorfatima2006org@gmail.com?subject=${subject}&body=${body}`;
+
+    window.location.href = mailtoLink;
+
+    if (formNote) {
+      formNote.textContent = 'Opening your email app... if nothing happens, email me directly.';
+      formNote.classList.add('success');
+    }
+  });
+}

@@ -6,6 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Noor Fatima — Full-Stack PERN Developer</title>
 
+  <!-- Basic SEO -->
+  <meta name="description" content="Noor Fatima is an aspiring Full-Stack PERN Developer (PostgreSQL, Express, React, Node.js) building full-stack web applications from database design to responsive interfaces. Open to internships and junior developer roles.">
+  <meta name="keywords" content="Noor Fatima, PERN Stack Developer, Full-Stack Developer, React Developer, Node.js Developer, Junior Developer, Pakistan Developer">
+  <meta name="author" content="Noor Fatima">
+  <link rel="canonical" href="https://noorfatima2006org-design.github.io/Portfolio/">
+
+  <!-- Open Graph / Facebook & LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noorfatima2006org-design.github.io/Portfolio/">
+  <meta property="og:title" content="Noor Fatima — Full-Stack PERN Developer">
+  <meta property="og:description" content="Aspiring Full-Stack PERN Developer building full-stack web applications from database design to responsive interfaces. Open to internships and junior developer roles.">
+  <meta property="og:image" content="https://noorfatima2006org-design.github.io/Portfolio/assest/favicon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assest/favicon.png">
+  <link rel="apple-touch-icon" href="assest/favicon.png">
+
   <!-- CSS file linked here -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -44,7 +61,7 @@
 
       <div class="buttons">
         <a href="#projects" class="btn btn-primary">View My Projects</a>
-        <a href="Noor_Fatima_Resume.pdf" download="Noor_Fatima_Resume.pdf" class="btn btn-secondary">Download Resume</a>
+        <a href="assest/Noor_Fatima_Resume.pdf" download="Noor_Fatima_Resume.pdf" class="btn btn-secondary">Download Resume</a>
       </div>
 
       <div class="links">
@@ -84,8 +101,6 @@
             <div class="progress" data-width="85"></div>
           </div>
         </div>
-
-
 
         <!-- JavaScript Bar -->
         <div class="skill-card">
@@ -268,7 +283,7 @@
       </div>
     </section>
 
-        <!--Personal Info Section-->
+    <!--Personal Info Section-->
     <section id="personalinfo" class="personalinfo-section">
       <h2 class="section-title">Personal Info</h2>
       <p class="section-subtitle">What I'm about, and where I'm headed.</p>
@@ -295,7 +310,7 @@
           <span class="info-icon">🚀</span>
           <div class="info-text">
             <span class="info-label">Currently Building</span>
-            <span class="info-value">A full CRUD app using PostgreSQL + Express + React + Node</span>
+            <span class="info-value">-</span>
           </div>
         </div>
 
@@ -325,9 +340,134 @@
 
       </div>
     </section>
+
+    <!--Contact Section-->
+    <section id="contact" class="contact-section">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Have an opportunity, a project, or just want to say hi? My inbox is open.</p>
+
+      <div class="contact-container">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info">
+          <a href="mailto:noorfatima2006org@gmail.com" class="contact-card">
+            <span class="contact-icon">📧</span>
+            <div class="info-text">
+              <span class="info-label">Email</span>
+              <span class="info-value">noorfatima2006org@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/noorfatima2006org-design" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-icon">💻</span>
+            <div class="info-text">
+              <span class="info-label">GitHub</span>
+              <span class="info-value">@noorfatima2006org-design</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/noor-fatima-3ba28640b/" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-icon">🔗</span>
+            <div class="info-text">
+              <span class="info-label">LinkedIn</span>
+              <span class="info-value">Noor Fatima</span>
+            </div>
+          </a>
+
+          <div class="contact-card contact-card-static">
+            <span class="contact-icon">📍</span>
+            <div class="info-text">
+              <span class="info-label">Based In</span>
+              <span class="info-value">Pakistan (Open to Remote)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a bit about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+          <p class="form-note" id="formNote">This opens your default email app with the message pre-filled.</p>
+        </form>
+
+      </div>
+    </section>
   </main>
+
+  <!--Footer-->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">Noor Fatima</a>
+        <p class="footer-tagline">Building my way to a strong PERN stack career, one project at a time.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/noorfatima2006org-design" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38
+                0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+                -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66
+                .07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15
+                -.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 2-.27c.68 0 1.36.09
+                2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15
+                0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2
+                0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/noor-fatima-3ba28640b/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14
+                1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85
+                3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13
+                2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/>
+            </svg>
+          </a>
+          <a href="mailto:noorfatima2006org@gmail.com" class="footer-social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5
+                2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2.5 7.3 5.47a1
+                1 0 0 0 1 0L19.8 6H4.2Zm15.8 1.6-7.14 5.35a3 3 0 0 1-3.32
+                0L4.4 7.6V18.5c0 .05.04.1.1.1h15c.05 0 .1-.05.1-.1V7.6Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-heading">Quick Links</span>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-back-to-top">
+        <a href="#home" class="back-to-top-btn" aria-label="Back to top">
+          <span>↑</span>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="footerYear"></span> Noor Fatima. All rights reserved.</p>
+      <p class="footer-madewith">Made with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
-
 </html>
